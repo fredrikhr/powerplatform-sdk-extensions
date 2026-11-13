@@ -163,10 +163,6 @@ public class SandboxWorkerEnvironmentInspectionPlugin : IPlugin
             },
         };
         containerContextEntity[nameof(EnvironmentInfo)] = envInfoEntity;
-        var allowedAppIds = containerContext.GetAllowedAppIds(
-            SandboxWorkerMain.ShimClient
-            );
-        containerContextEntity["AllowedAppIds"] = allowedAppIds;
         paramsOut[OutputParameterNames.ContainerContext] = containerContextEntity;
     }
 

@@ -228,26 +228,4 @@ public readonly record struct IContainerContext
         args: [shimServiceClient.Target],
         culture: System.Globalization.CultureInfo.InvariantCulture
         ));
-
-    public readonly string GetAllowedAppIds(ISandboxWorkerShimServiceClient shimServiceClient) => (string)TypeReference.InvokeMember(
-        nameof(GetAllowedAppIds),
-        BindingFlags.Instance |
-        BindingFlags.Public |
-        BindingFlags.InvokeMethod,
-        binder: default,
-        Target,
-        args: [shimServiceClient.Target],
-        culture: System.Globalization.CultureInfo.InvariantCulture
-        );
-
-    public readonly bool GetAddNonceValidatorInterceptor(ISandboxWorkerShimServiceClient shimServiceClient) => (bool)TypeReference.InvokeMember(
-        nameof(GetAddNonceValidatorInterceptor),
-        BindingFlags.Instance |
-        BindingFlags.Public |
-        BindingFlags.InvokeMethod,
-        binder: default,
-        Target,
-        args: [shimServiceClient.Target],
-        culture: System.Globalization.CultureInfo.InvariantCulture
-        );
 }

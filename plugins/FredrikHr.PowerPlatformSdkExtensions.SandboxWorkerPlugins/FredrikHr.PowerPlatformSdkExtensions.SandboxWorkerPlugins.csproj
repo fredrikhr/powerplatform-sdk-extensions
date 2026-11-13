@@ -3,8 +3,9 @@
 
   <PropertyGroup>
     <PackageId>frh_PowerPlatformSdkExtensions_SandboxWorkerPlugins</PackageId>
-    <Version>1.4.1</Version>
+    <Version>1.5.0</Version>
     <Description>No description provided.</Description>
+    <NoWarn>$(NoWarn);NU5100</NoWarn>
   </PropertyGroup>
 
   <ItemGroup>
@@ -21,6 +22,10 @@
     />
     <PackageReference Include="Autofac" PrivateAssets="All" />
     <PackageReference Include="Google.Protobuf" PrivateAssets="All" />
+    <PackageReference Include="Grpc.Core" PrivateAssets="All" />
+    <PackageReference Include="Grpc.Core.Api" PrivateAssets="All" />
+    <PackageReference Include="Newtonsoft.Json" PrivateAssets="All" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" PrivateAssets="All" />
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" PrivateAssets="All" />
     <PackageReference Include="System.ValueTuple" PrivateAssets="All" />
   </ItemGroup>
@@ -42,16 +47,8 @@
       <HintPath>..\..\bld\dataversesandboxworker\CoreFramework.PowerPlatform.ResourceDiscovery.dll</HintPath>
       <Private>true</Private>
     </Reference>
-    <Reference Include="Grpc.Core.Api, Culture=neutral, PublicKeyToken=d754f35622e28bad">
-      <HintPath>..\..\bld\dataversesandboxworker\Grpc.Core.Api.dll</HintPath>
-      <Private>true</Private>
-    </Reference>
     <Reference Include="Microsoft.PowerPlatform.Plex.SidecarContract, Culture=neutral, PublicKeyToken=31bf3856ad364e35">
       <HintPath>..\..\bld\dataversesandboxworker\Microsoft.PowerPlatform.Plex.SidecarContract.dll</HintPath>
-      <Private>true</Private>
-    </Reference>
-    <Reference Include="Newtonsoft.Json, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed">
-      <HintPath>..\..\bld\dataversesandboxworker\Newtonsoft.Json.dll</HintPath>
       <Private>true</Private>
     </Reference>
   </ItemGroup>
