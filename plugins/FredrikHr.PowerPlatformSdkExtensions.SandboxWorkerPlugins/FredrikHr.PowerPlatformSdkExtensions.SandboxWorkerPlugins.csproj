@@ -17,6 +17,10 @@
 
   <ItemGroup>
     <ProjectReference
+      Include="..\..\libraries\FredrikHr.PowerPlatformSdkExtensions.PluginRuntime\FredrikHr.PowerPlatformSdkExtensions.PluginRuntime.csproj"
+      Pack="true"
+    />
+    <ProjectReference
       Include="..\..\libraries\FredrikHr.PowerPlatformSdkExtensions.SandboxWorker.Reflection\FredrikHr.PowerPlatformSdkExtensions.SandboxWorker.Reflection.csproj"
       Pack="true"
     />

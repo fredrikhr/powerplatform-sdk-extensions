@@ -6,17 +6,14 @@ using Microsoft.CDSRuntime.SandboxWorker;
 using Microsoft.PowerApps.CoreFramework.CapCoreServices.TopologyModel;
 using Microsoft.PowerApps.CoreFramework.PowerPlatform.ResourceDiscovery;
 
+using FredrikHr.PowerPlatformSdkExtensions.PluginRuntime;
+
 using static FredrikHr.PowerPlatformSdkExtensions.SandboxWorkerPlugins.SandboxWorkerPluginHelpers;
 
 namespace FredrikHr.PowerPlatformSdkExtensions.SandboxWorkerPlugins;
 
-public class SandboxWorkerEnvironmentInspectionPlugin : IPlugin
+public class SandboxWorkerEnvironmentInspectionPlugin() : PluginBase(), IPlugin
 {
-    static SandboxWorkerEnvironmentInspectionPlugin()
-    {
-        PluginDependencyAssemblyLoader.DeregisterTracingService(null);
-    }
-
     private static class OutputParameterNames
     {
         public const string CurrentDirectory = nameof(Environment.CurrentDirectory);
@@ -46,24 +43,13 @@ public class SandboxWorkerEnvironmentInspectionPlugin : IPlugin
         public const string SSLCertFiles = nameof(SSLCertFiles);
     }
 
-    public void Execute(IServiceProvider serviceProvider)
+    public new void Execute(IServiceProvider serviceProvider)
     {
-        if (serviceProvider is null) return;
-
-        var execCtx = serviceProvider.Get<IExecutionContext>() ??
-            throw new InvalidPluginExecutionException(
-                OperationStatus.Failed,
-                $"${nameof(IExecutionContext)} is null."
-                );
-
-        var trace = serviceProvider.Get<ITracingService>();
-        var logger = serviceProvider.Get<ILogger>();
-
-        PluginDependencyAssemblyLoader.RegisterTracingService(trace);
-
-        try { ExecuteCore(execCtx, trace); }
+        try { base.Execute(serviceProvider); }
         catch (TypeInitializationException typeInitExcept)
         {
+            var trace = serviceProvider.Get<ITracingService>();
+            var logger = serviceProvider.Get<ILogger>();
             logger.LogCritical(LogExceptionFormat, typeInitExcept);
             trace.Trace(TraceExceptionFormat, typeInitExcept);
             throw new InvalidPluginExecutionException(
@@ -73,10 +59,14 @@ public class SandboxWorkerEnvironmentInspectionPlugin : IPlugin
                 httpStatus: PluginHttpStatusCode.InternalServerError
                 );
         }
-        finally
-        {
-            PluginDependencyAssemblyLoader.DeregisterTracingService(trace);
-        }
+    }
+
+    protected override void ExecuteCore(IServiceProvider serviceProvider, PluginExecutionInformation info)
+    {
+        ExecuteCore(
+            serviceProvider.Get<IExecutionContext>(),
+            info?.TracingService ??
+            serviceProvider.Get<ITracingService>());
     }
 
     private static void ExecuteCore(IExecutionContext execCtx, ITracingService trace)

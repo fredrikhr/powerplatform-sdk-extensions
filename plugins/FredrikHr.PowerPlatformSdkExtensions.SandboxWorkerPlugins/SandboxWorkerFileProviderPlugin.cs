@@ -1,10 +1,12 @@
 using System.Reflection;
 
+using FredrikHr.PowerPlatformSdkExtensions.PluginRuntime;
+
 using static FredrikHr.PowerPlatformSdkExtensions.SandboxWorkerPlugins.SandboxWorkerPluginHelpers;
 
 namespace FredrikHr.PowerPlatformSdkExtensions.SandboxWorkerPlugins;
 
-public class SandboxWorkerFileProviderPlugin : IPlugin
+public class SandboxWorkerFileProviderPlugin() : PluginBase(), IPlugin
 {
     private static class InputParameterNames
     {
@@ -25,7 +27,7 @@ public class SandboxWorkerFileProviderPlugin : IPlugin
         "CA1031: Do not catch general exception types",
         Justification = nameof(ITracingService)
         )]
-    public void Execute(IServiceProvider serviceProvider)
+    protected override void ExecuteCore(IServiceProvider serviceProvider, PluginExecutionInformation info)
     {
         if (serviceProvider is null) return;
         var pluginCtx = serviceProvider.Get<IPluginExecutionContext>() ??
