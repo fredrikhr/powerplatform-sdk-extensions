@@ -2,11 +2,16 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "PowerPlatformSdkExtSandboxWorkerCustomApi | Package Solution",
-      "type": "dotnet",
-      "task": "build",
+      "label": "Package Power Platform solution",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "build",
+        "--configuration",
+        "${input:DotnetConfiguration}",
+        "powerplatform${/}${input:PowerPlatformSolutionUniqueName}"
+      ],
       "group": "build",
-      "file": "powerplatform/PowerPlatformSdkExtSandboxWorkerCustomApi",
       "problemMatcher": ["$msCompile"],
       "presentation": {
         "echo": true,
@@ -19,6 +24,9 @@
     },
     {
       "label": "Push solution to Power Platform",
+      "dependsOn": [
+        "Package Power Platform solution"
+      ],
       "type": "process",
       "command": "dotnet",
       "args": [
@@ -56,7 +64,7 @@
         "sync",
         "--async",
         "--packagetype",
-        "Unmanaged",
+        "${input:PowerPlatformSolutionPackageType}",
         "--solution-folder",
         "powerplatform${/}${input:PowerPlatformSolutionUniqueName}${/}src"
       ],
@@ -95,7 +103,19 @@
       "options": [
         "Debug",
         "Release",
-      ]
+      ],
+      "default": "Debug"
+    },
+    {
+      "type": "pickString",
+      "id": "PowerPlatformSolutionPackageType",
+      "description": "Power Platform Solution package type",
+      "options": [
+        "Unmanaged",
+        "Managed",
+        "Both"
+      ],
+      "default": "Unmanaged"
     },
     {
       "type": "pickString",
