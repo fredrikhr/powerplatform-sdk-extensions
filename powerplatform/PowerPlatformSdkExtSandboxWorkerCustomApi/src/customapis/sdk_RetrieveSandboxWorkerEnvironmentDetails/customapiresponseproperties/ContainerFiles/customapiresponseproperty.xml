@@ -6,6 +6,6 @@
     <label description="ContainerFiles" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_RetrieveSandboxWorkerEnvironmentDetails-Out-ContainerFiles</name>
+  <name>ContainerFiles</name>
   <type>3</type>
 </customapiresponseproperty>

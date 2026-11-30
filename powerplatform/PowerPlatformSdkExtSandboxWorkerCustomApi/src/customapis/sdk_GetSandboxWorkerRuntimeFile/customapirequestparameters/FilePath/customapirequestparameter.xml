@@ -7,6 +7,6 @@
   </displayname>
   <iscustomizable>0</iscustomizable>
   <isoptional>0</isoptional>
-  <name>sdk_GetSandboxWorkerRuntimeFile-In-FilePath</name>
+  <name>FilePath</name>
   <type>10</type>
 </customapirequestparameter>

@@ -6,6 +6,6 @@
     <label description="Is64BitOperatingSystem" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_RetrieveSandboxWorkerEnvironmentDetails-Out-Is64BitOperatingSystem</name>
+  <name>Is64BitOperatingSystem</name>
   <type>0</type>
 </customapiresponseproperty>

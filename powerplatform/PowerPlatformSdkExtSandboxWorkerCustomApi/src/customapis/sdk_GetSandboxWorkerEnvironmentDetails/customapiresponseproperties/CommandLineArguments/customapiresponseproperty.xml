@@ -6,6 +6,6 @@
     <label description="CommandLineArguments" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_GetSandboxWorkerEnvironmentDetails-Out-CommandLineArguments</name>
+  <name>CommandLineArguments</name>
   <type>11</type>
 </customapiresponseproperty>

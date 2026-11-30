@@ -6,6 +6,6 @@
     <label description="SharedVariables" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_RetrieveSandboxWorkerEnvironmentDetails-Out-SharedVariables</name>
+  <name>SharedVariables</name>
   <type>4</type>
 </customapiresponseproperty>

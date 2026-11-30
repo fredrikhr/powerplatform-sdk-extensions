@@ -6,6 +6,6 @@
     <label description="StackTrace" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_RetrieveSandboxWorkerEnvironmentDetails-Out-StackTrace</name>
+  <name>StackTrace</name>
   <type>10</type>
 </customapiresponseproperty>

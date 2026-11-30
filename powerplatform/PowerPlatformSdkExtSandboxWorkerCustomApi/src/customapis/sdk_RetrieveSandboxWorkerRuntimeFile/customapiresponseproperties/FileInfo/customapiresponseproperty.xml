@@ -6,6 +6,6 @@
     <label description="FileInfo" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_RetrieveSandboxWorkerRuntimeFile-Out-FileInfo</name>
+  <name>FileInfo</name>
   <type>3</type>
 </customapiresponseproperty>

@@ -6,6 +6,6 @@
     <label description="CurrentDirectory" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_RetrieveSandboxWorkerEnvironmentDetails-Out-CurrentDirectory</name>
+  <name>CurrentDirectory</name>
   <type>10</type>
 </customapiresponseproperty>

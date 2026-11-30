@@ -6,6 +6,6 @@
     <label description="ContentBase64" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_GetSandboxWorkerRuntimeFile-Out-ContentBase64</name>
+  <name>ContentBase64</name>
   <type>10</type>
 </customapiresponseproperty>

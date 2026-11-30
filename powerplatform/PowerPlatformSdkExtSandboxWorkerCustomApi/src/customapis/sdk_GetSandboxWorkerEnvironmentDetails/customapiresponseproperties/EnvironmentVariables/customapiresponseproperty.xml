@@ -6,6 +6,6 @@
     <label description="EnvironmentVariables" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_GetSandboxWorkerEnvironmentDetails-Out-EnvironmentVariables</name>
+  <name>EnvironmentVariables</name>
   <type>4</type>
 </customapiresponseproperty>

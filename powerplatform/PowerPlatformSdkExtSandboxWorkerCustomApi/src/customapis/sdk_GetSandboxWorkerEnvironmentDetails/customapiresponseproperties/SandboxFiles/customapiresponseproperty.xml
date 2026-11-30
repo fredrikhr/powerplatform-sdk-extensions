@@ -6,6 +6,6 @@
     <label description="SandboxFiles" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_GetSandboxWorkerEnvironmentDetails-Out-SandboxFiles</name>
+  <name>SandboxFiles</name>
   <type>3</type>
 </customapiresponseproperty>

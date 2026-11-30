@@ -6,6 +6,6 @@
     <label description="OSDescription" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_RetrieveSandboxWorkerEnvironmentDetails-Out-OSDescription</name>
+  <name>OSDescription</name>
   <type>10</type>
 </customapiresponseproperty>

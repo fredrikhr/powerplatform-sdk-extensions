@@ -6,6 +6,6 @@
     <label description="UserName" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_GetSandboxWorkerEnvironmentDetails-Out-UserName</name>
+  <name>UserName</name>
   <type>10</type>
 </customapiresponseproperty>

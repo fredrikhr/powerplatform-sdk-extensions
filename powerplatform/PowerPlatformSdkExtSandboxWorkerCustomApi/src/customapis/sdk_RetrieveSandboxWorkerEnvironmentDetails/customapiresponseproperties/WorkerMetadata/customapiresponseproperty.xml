@@ -6,6 +6,6 @@
     <label description="WorkerMetadata" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_RetrieveSandboxWorkerEnvironmentDetails-Out-WorkerMetadata</name>
+  <name>WorkerMetadata</name>
   <type>10</type>
 </customapiresponseproperty>

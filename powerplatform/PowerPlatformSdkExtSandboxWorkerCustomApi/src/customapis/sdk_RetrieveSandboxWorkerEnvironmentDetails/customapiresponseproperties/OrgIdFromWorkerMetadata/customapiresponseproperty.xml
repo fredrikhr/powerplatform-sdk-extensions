@@ -6,6 +6,6 @@
     <label description="OrgIdFromWorkerMetadata" languagecode="1033" />
   </displayname>
   <iscustomizable>0</iscustomizable>
-  <name>sdk_RetrieveSandboxWorkerEnvironmentDetails-Out-OrgIdFromWorkerMetadata</name>
+  <name>OrgIdFromWorkerMetadata</name>
   <type>12</type>
 </customapiresponseproperty>

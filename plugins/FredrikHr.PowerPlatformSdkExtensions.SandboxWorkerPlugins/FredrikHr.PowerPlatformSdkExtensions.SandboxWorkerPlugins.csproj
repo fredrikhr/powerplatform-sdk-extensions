@@ -3,9 +3,13 @@
 
   <PropertyGroup>
     <PackageId>frh_PowerPlatformSdkExtensions_SandboxWorkerPlugins</PackageId>
-    <Version>1.5.0</Version>
+    <Version>1.6.0</Version>
     <Description>No description provided.</Description>
     <NoWarn>$(NoWarn);NU5100</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Grpc_SkipNativeLibsCopy>true</Grpc_SkipNativeLibsCopy>
   </PropertyGroup>
 
   <ItemGroup>
